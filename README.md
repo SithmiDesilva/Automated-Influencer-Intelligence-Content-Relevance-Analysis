@@ -1,1 +1,3 @@
 # Automated-Influencer-Intelligence-Content-Relevance-Analysis
+
+Develop a Python-based influencer intelligence system to identify, collect, monitor, and prioritize a database of 1,000–5,000 potential influencers relevant to TilliT's target audience and industry. Implement cosine similarity analysis using NLP techniques to evaluate influencer content against TilliT's key focus areas, including food traceability, organic certification, allergen-free claims, gluten-free products, food safety, and certification transparency. The system should generate relevance scores, categorize influencers based on content alignment, and prioritize high-potential profiles for personalized outreach and feedback collection on TilliT's public verification page.
